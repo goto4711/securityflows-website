@@ -20,11 +20,11 @@ Every page keeps its original Wix address (e.g. `/people`, `/post/mess-and-data-
 
 ## Differences from the Wix site
 
-- The **contact form** is gone (a static site can't receive form submissions); the page still gives securityflows@kcl.ac.uk.
+- The **contact form** is gone (a static site can't receive form submissions); the contact page now only gives securityflows@kcl.ac.uk.
 - **Email links on the People page** now go to the address they display. On Wix, most of them actually opened an email to alvina.hoffmann@kcl.ac.uk.
 - Wix extras (search, share buttons, likes/view counts, the Wix cookie banner) are not included.
 - Images are web-quality copies; the full-resolution originals are not included.
-- The privacy policy still says the site is hosted on Wix. You may want to update that paragraph after moving.
+- The privacy policy was updated (December 2026) to describe hosting on GitHub Pages: no contact form, no cookies, GitHub logs visitor IP addresses for security.
 
 ## Hosting on GitHub Pages and keeping www.securityflows.org
 
